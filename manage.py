@@ -3,7 +3,7 @@
 import os
 import sys
 
-
+# funcion para ejecutar el servidor
 def main():
     """Run administrative tasks."""
     os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'tecnopunto.settings')
